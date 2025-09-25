@@ -1,4 +1,4 @@
-# Calculadora de Salario (Sin API)
+# Calculadora de Salario (Sin API como solucion a usar api pagas)
 
 Versión que no usa ningún servicio externo. Todas las tasas están hardcodeadas en el servidor.
 
